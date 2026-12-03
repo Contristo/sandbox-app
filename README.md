@@ -2,6 +2,8 @@
 
 A tiny invoice calculator used to test the Optura GitHub integration.
 
+The VAT rate is 19%.
+
 ## Usage
 
 ```bash
